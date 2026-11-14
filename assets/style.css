@@ -501,15 +501,99 @@ img{ max-width: 100%; display:block; }
 /* =========================================================
    Projects
 ========================================================= */
+.projects-grid{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
 .project-card{
   background: var(--bg-card);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 26px 28px;
+  transition: border-color .2s ease, transform .2s ease;
 }
-.project-card h3{ font-size: 16px; margin-bottom: 10px; }
-.project-card p{ color: var(--text-dim); font-size: 14.5px; margin-bottom: 16px; max-width: 620px; }
+.project-card:hover{
+  border-color: var(--teal);
+}
+.project-head{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.project-head h3{ font-size: 17px; }
+.project-badge{
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--amber);
+  background: var(--amber-soft);
+  border: 1px solid var(--amber-soft);
+  border-radius: 100px;
+  padding: 3px 10px;
+}
+.project-card p{ color: var(--text-dim); font-size: 14px; margin-bottom: 16px; line-height: 1.6; }
+.project-meta-note{
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-bottom: 16px !important;
+}
+.project-meta-note strong{
+  color: var(--teal);
+}
+.project-features{
+  margin: 0 0 16px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 16px;
+  list-style: none;
+}
+.project-features li{
+  position: relative;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.5;
+}
+.project-features li::before{
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--amber);
+}
 .project-card .tag-list span{ color: var(--text-dim); }
+.project-actions{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.project-link{
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--amber);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: color .15s ease;
+}
+.project-link:hover{
+  color: #DDB93B;
+  text-decoration: underline;
+}
+.project-link-alt{
+  color: var(--teal);
+}
+.project-link-alt:hover{
+  text-decoration: underline;
+}
 
 /* =========================================================
    Contact
@@ -666,6 +750,7 @@ a.contact-item .contact-value{ color: var(--amber); }
   .java-watch{ align-self: flex-start; }
   .ctf-grid{ grid-template-columns: 1fr; }
   .contact-grid{ grid-template-columns: 1fr; }
+  .project-features{ grid-template-columns: 1fr; }
   .nav{
     position: absolute; top: 64px; left: 0; right: 0;
     background: var(--bg-raised);

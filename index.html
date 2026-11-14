@@ -482,12 +482,45 @@
   <section id="projects" class="section wrap">
     <p class="section-tag">// 07 — projects</p>
     <h2 class="section-title">Selected builds</h2>
-    <div class="project-card">
-      <h3>2D Shooter Game</h3>
-      <p>A 2D shooter game built with C++ and OpenGL, covering rendering, collision detection, and game-loop fundamentals outside of security work.</p>
-      <div class="tag-list">
-        <span>C++</span><span>OpenGL</span>
-      </div>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-head">
+          <div>
+            <h3>Windows Security Log Analyzer</h3>
+          </div>
+          <span class="project-badge">Course Project · Java OOP</span>
+        </div>
+        <p>A Java Swing desktop application designed for importing, searching, and analyzing Windows Security Event Logs (CSV and XML). The system parses noisy raw event logs into indexed in-memory data structures, delivers real-time statistical breakdowns, detects suspicious activities with 8 rule-based checks, and exports forensic reports.</p>
+        <p class="project-meta-note"><strong>Academic Context:</strong> Developed for Course: Project-II (ICT-2200) | Object Oriented Programming and Design with Java at Mawlana Bhashani Science and Technology University. Presented by <strong>Mohitul Islam (IT24065)</strong> &amp; Pritom Kumar Sen Anom (IT24061), supervised by <strong>Dr. Sajjad Waheed</strong> (Professor, Dept. of ICT, MBSTU).</p>
+        <ul class="project-features">
+          <li><strong>Multi-Format Ingestion:</strong> Ingests large security audit logs from CSV and XML exports (tested up to 35,000+ events).</li>
+          <li><strong>8 Rule-Based Threat Checks:</strong> Flags brute force attempts, account lockouts, user account deletions, privilege escalations, and off-hour logins.</li>
+          <li><strong>High-Speed Search &amp; Indexing:</strong> In-memory event repository indexed by username, IP, and Event ID with real-time statistics.</li>
+          <li><strong>Forensic Reporting:</strong> Exports formatted TXT summary and CSV incident reports for forensic analysis.</li>
+        </ul>
+        <div class="tag-list">
+          <span>Java (JDK 17+)</span><span>Java Swing</span><span>Apache Maven</span><span>Commons CSV</span><span>Java DOM XML</span><span>PowerShell</span><span>JUnit 5</span><span>Layered OOP Architecture</span>
+        </div>
+        <div class="project-actions">
+          <a class="project-link" href="https://github.com/Anom-27/Windows_Security_Log_Analyzer" target="_blank" rel="noopener">GitHub repository ↗</a>
+          <a class="project-link project-link-alt" href="assets/Windows_Security_Log_Poster.pdf" target="_blank" rel="noopener">View project poster (PDF) ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <div>
+            <h3>2D Shooter Game</h3>
+          </div>
+          <span class="project-badge">Game Dev &amp; Graphics</span>
+        </div>
+        <p>A 2D shooter game built with C++ and OpenGL, covering custom rendering pipelines, collision detection, sprite physics, and high-performance game-loop fundamentals outside of security work.</p>
+        <div class="tag-list">
+          <span>C++</span><span>OpenGL</span><span>Game Loop</span><span>2D Physics</span>
+        </div>
+      </article>
+
     </div>
   </section>
 
